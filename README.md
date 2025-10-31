@@ -170,8 +170,11 @@ User Dashboard: A dedicated page for users to view their upcoming appointments a
 👥 Team
 
 Khushii Bhatia
+
 Harshda Chhabra
+
 Ishaan Pant
+
 Varun Chaurasia
 
 This project was built for the MUJHackX
