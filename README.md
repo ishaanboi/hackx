@@ -5,14 +5,23 @@ A voice and chat-based AI assistant built for the MUJHACKX 2.0 hackathon. This p
 📖 Table of Contents
 
 About The Project
+
 Core Features
+
 Technology Stack
+
 Getting Started
+
 Prerequisites
+
 Installation
+
 Usage Flow
+
 API Endpoints
+
 Future Work
+
 Team
 
 📍 About The Project
